@@ -7,7 +7,7 @@
 # syntax=docker/dockerfile:1.28@sha256:bb22d9815c728170f72750f4e5b0d672e06176142e1d602c7e66c050100b7e5b
 
 # Wolfi-based node builder, pinned by digest (override via --build-arg).
-ARG NODE_IMAGE=cgr.dev/chainguard/node@sha256:3fb5318a58807dec0f2ece547efbe8d62c67b7b2fd91a16795b98651d6385dbe
+ARG NODE_IMAGE=cgr.dev/chainguard/node@sha256:e928b3bf38b886c2e9db6e31e592372f26b29a15558c259dc57d94b8fce06d0b
 
 FROM ${NODE_IMAGE} AS builder
 
