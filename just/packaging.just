@@ -29,7 +29,7 @@ vol_target := project + "-target"
 host_uid := `id -u`
 host_gid := `id -g`
 
-nfpm_image := "ghcr.io/goreleaser/nfpm:v2.49.0@sha256:9ea46a59c4d055ef7071b22f3520b53e8dad98e18043b2f881b53bd7ffec634e"
+nfpm_image := "ghcr.io/goreleaser/nfpm:v2.49.2@sha256:e99e1949b642d2062086ad5d26e83259ff063ee5e05d7dfec2d031af6d3e9c61"
 
 # Host -> nfpm arch mapping, resolved by just (not the shell).
 nfpm_arch := if arch() == "x86_64" { "amd64" } else if arch() == "aarch64" { "arm64" } else { error("unsupported arch: " + arch()) }
